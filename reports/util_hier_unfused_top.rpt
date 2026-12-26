@@ -1,0 +1,32 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sat Dec 26 12:57:11 2026
+| Host         : Akshaya running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/Users/aksha/Downloads/BN_Folding_Project/BN_Folding_Project/reports/util_hier_unfused_top.rpt
+| Design       : unfused_top
+| Device       : xc7a35tcsg324-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-----------------+-------------+------------+------------+---------+------+-----+--------+--------+------------+
+|     Instance    |    Module   | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++-----------------+-------------+------------+------------+---------+------+-----+--------+--------+------------+
+| unfused_top     |       (top) |        393 |        388 |       0 |    5 | 262 |      0 |      2 |          5 |
+|   (unfused_top) |       (top) |          0 |          0 |       0 |    0 |   2 |      0 |      2 |          0 |
+|   u_bn          |    bn_stage |        109 |        104 |       0 |    5 | 109 |      0 |      0 |          4 |
+|   u_conv        | conv_engine |        284 |        284 |       0 |    0 | 151 |      0 |      0 |          1 |
++-----------------+-------------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
